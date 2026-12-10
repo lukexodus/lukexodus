@@ -16,6 +16,7 @@ commit history.
 - **2023, first year of college** — attendance, grades and inventory portals deployed at two
   public high schools (CBNHS Poblacion, General Artemio Ricarte SHS), hand-coded before I used
   agents. 1st place in the college-wide web development competition.
+- **2024, second year** — 3rd place, college coding competition.
 - **2025** — Hack4Gov regional CTF, 1st runner-up.
 - **2026** — Hack4Gov regional champion, national qualifier; founded CCIS's Hack4Gov training
   programme.
