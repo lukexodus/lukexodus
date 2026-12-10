@@ -12,9 +12,7 @@ Most of what follows is verifiable by clicking a commit history. That is deliber
   port with CMake, jansson and OpenXLSX ([`qrar`](https://github.com/lukexodus/qrar),
   [`qrar-cpp`](https://github.com/lukexodus/qrar-cpp)).
 - **2022** — *Hanapsalita*, a hand-coded Tagalog word finder in PHP. It ranked at the top of
-  Google for its use case, then became redundant when LLMs made lookup free. The first time
-  a product of mine lost its moat — and the reason I now build things with a measurement
-  story rather than a content story.
+  Google for its use case, then became redundant when LLMs made lookup free.
 - **2023** — attendance, grades and inventory portals deployed at two public high schools
   (CBNHS Poblacion and General Artemio Ricarte SHS). Hand-coded, before I used agents for
   anything.
