@@ -1,9 +1,10 @@
 # Adrian Luke Labasan
 
-Computer Science student in Ilocos Norte, Philippines. I build software for local
-institutions — public high schools, a college CTF programme — and for people who ask me for
-it, including a commissioned accessibility app for special-needs learners. Everything below
-is checkable in a commit history.
+Computer Science student at the College of Computing and Information Sciences, Mariano
+Marcos State University. I build software for local institutions — public high schools, a
+city legislature, my college's CTF programme — and for people who ask me for it, including a
+commissioned accessibility app for special-needs learners. Everything below is checkable in a
+commit history.
 
 ## Timeline
 
@@ -16,7 +17,7 @@ is checkable in a commit history.
   (CBNHS Poblacion, General Artemio Ricarte SHS). Hand-coded, before I used agents.
 - **First year of college** — 1st place, college-wide web development competition.
 - **2025** — Hack4Gov regional CTF, 1st runner-up.
-- **2026** — Hack4Gov regional champion, national qualifier; founded my college's training
+- **2026** — Hack4Gov regional champion, national qualifier; founded CCIS's Hack4Gov training
   programme.
 - **2026** — [`batac-dms`](https://github.com/lukexodus/batac-dms), document workflow for a
   city legislature. OJT team work: we built the initial system, another team continued it.
