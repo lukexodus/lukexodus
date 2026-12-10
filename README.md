@@ -44,7 +44,7 @@ Coursework, kept public as a reference. Not maintained, not production.
 
 ## Assessment
 
-TOPCIT — **600 / 1000**, Level 3 (Competent, 400–649).
+TOPCIT — **600 / 1000**, Level 3 (Competent, 400–649). Sitting of 10 December 2025.
 
 ## Tools
 
