@@ -24,6 +24,7 @@ is checkable in a commit history.
 
 | Work | What it is |
 | --- | --- |
+| *Hanapsalita* | Tagalog word finder, hand-coded in PHP (2022). At its peak it averaged around **10,000 users a month**. Retired: LLMs made lookup free. Source is private. |
 | School portals | Express + MongoDB + React, 71 endpoints across attendance, grades, inventory and sections. Deployed at two high schools; now being hardened (below). |
 | [`ccis-ctfd`](https://github.com/lukexodus/ccis-ctfd) | CTFd deployment behind Hack4Gov training events: challenge authoring, scoring, event ops. |
 | [`batac-dms`](https://github.com/lukexodus/batac-dms) | Numbering, routing, deadlines and audit history for a legislature. TypeScript modular monolith on PostgreSQL. **Team project (OJT)** — initial system only. |
