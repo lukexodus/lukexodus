@@ -34,7 +34,8 @@ commissioned accessibility app for special-needs learners.
 
 ## Academic work
 
-Coursework, kept public as a reference. Not maintained, not production.
+Coursework, kept public as a reference. Not maintained, not production. Third-year items
+together, then fourth.
 
 - [`qrar`](https://github.com/lukexodus/qrar) and
   [`qrar-cpp`](https://github.com/lukexodus/qrar-cpp) — a QR code attendance recorder in
@@ -49,15 +50,16 @@ Coursework, kept public as a reference. Not maintained, not production.
 - [`bhw-allocation`](https://github.com/lukexodus/bhw-allocation) — integer-programming model
   allocating Barangay Health Workers across Batac City's 43 barangays under the RA 7883
   staffing ratios. *Operations Research, third year.*
-- [`minicalc`](https://github.com/lukexodus/minicalc) — lexer, precedence-aware
-  recursive-descent parser, checked-arithmetic AST evaluator. *Programming Languages, fourth
-  year.*
+- [`chenda`](https://github.com/lukexodus/chenda) — marketplace for perishable goods that ranks
+  listings by a proximity-freshness score. TypeScript, PostgreSQL, containerised. *Software
+  Engineering, third year.*
+- [`inabel-pattern-identifier`](https://github.com/lukexodus/inabel-pattern-identifier) — Prolog
+  expert system identifying 22 Ilocano weaving patterns. *Artificial Intelligence, third year.*
+- [`minicalc`](https://github.com/lukexodus/minicalc) — lexer, precedence-aware recursive-descent
+  parser, checked-arithmetic AST evaluator. *Programming Languages, fourth year.*
 - [`ccis-heat-load-backup-sim`](https://github.com/lukexodus/ccis-heat-load-backup-sim) —
   time-stepped model of a building's power demand under heat, used to size solar and battery
   backup. *Modelling and Simulation, fourth year.*
-- [`inabel-pattern-identifier`](https://github.com/lukexodus/inabel-pattern-identifier) —
-  Prolog expert system identifying 22 Ilocano weaving patterns. *Artificial Intelligence,
-  third year.*
 
 ## Assessment
 
