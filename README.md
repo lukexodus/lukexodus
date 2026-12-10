@@ -3,8 +3,7 @@
 Computer Science student at the College of Computing and Information Sciences, Mariano
 Marcos State University. I build software for local institutions — public high schools, a
 city legislature, my college's CTF programme — and for people who ask me for it, including a
-commissioned accessibility app for special-needs learners. Everything below is checkable in a
-commit history.
+commissioned accessibility app for special-needs learners.
 
 ## Timeline
 
