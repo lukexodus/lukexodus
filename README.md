@@ -37,18 +37,20 @@ commissioned accessibility app for special-needs learners.
 Coursework, kept public as a reference. Not maintained, not production.
 
 - [`qrar`](https://github.com/lukexodus/qrar) and
-  [`qrar-cpp`](https://github.com/lukexodus/qrar-cpp) — grade 11 research project: a QR code
-  attendance recorder in Python, syncing to Google Sheets with email notifications, then
-  rewritten in C and C++ with CMake, jansson and OpenXLSX.
+  [`qrar-cpp`](https://github.com/lukexodus/qrar-cpp) — a QR code attendance recorder in
+  Python, syncing to Google Sheets with email notifications, then rewritten in C and C++ with
+  CMake, jansson and OpenXLSX. *Practical Research, grade 11.*
 - [`dcrlm`](https://github.com/lukexodus/dcrlm) — Lamport clocks, a lock server, a naming
-  server, and tests for each.
+  server, and tests for each. *Computer Networking, third year.*
 - [`minicalc`](https://github.com/lukexodus/minicalc) — lexer, precedence-aware
-  recursive-descent parser, checked-arithmetic AST evaluator.
+  recursive-descent parser, checked-arithmetic AST evaluator. *Programming Languages, fourth
+  year.*
 - [`ccis-heat-load-backup-sim`](https://github.com/lukexodus/ccis-heat-load-backup-sim) —
   time-stepped model of a building's power demand under heat, used to size solar and battery
-  backup.
+  backup. *Modelling and Simulation, fourth year.*
 - [`inabel-pattern-identifier`](https://github.com/lukexodus/inabel-pattern-identifier) —
-  Prolog expert system identifying 22 Ilocano weaving patterns.
+  Prolog expert system identifying 22 Ilocano weaving patterns. *Artificial Intelligence,
+  third year.*
 
 ## Assessment
 
