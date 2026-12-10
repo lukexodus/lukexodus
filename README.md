@@ -11,8 +11,8 @@ commissioned accessibility app for special-needs learners.
   C and C++ (academic work below).
 - **2022** — *Hanapsalita*, a hand-coded Tagalog word finder in PHP. It ranked at the top of
   Google for its use case, then became redundant when LLMs made lookup free.
-- **2022, grade 12** — attendance, grades and inventory portals built for two public high
-  schools (CBNHS Poblacion, General Artemio Ricarte SHS), hand-coded before I used agents. The
+- **2022, grade 12** — attendance, grades and inventory portal, hand-coded before I used
+  agents: written for CBNHS Poblacion, put into service at General Artemio Ricarte SHS. The
   repositories were published the following year.
 - **2023, first year of college** — 1st place, college-wide web development competition.
 - **2024, second year** — 3rd place, college coding competition.
@@ -27,7 +27,7 @@ commissioned accessibility app for special-needs learners.
 | Work | What it is |
 | --- | --- |
 | *Hanapsalita* | Tagalog word finder, hand-coded in PHP (2022). At its peak it averaged around **10,000 users a month**. Retired: LLMs made lookup free. Source is private. |
-| School portals | Express + MongoDB + React, 71 endpoints across attendance, grades, inventory and sections. Deployed at CBNHS Poblacion and GARSH; no longer in production. |
+| School portals | Express + MongoDB + React, 71 endpoints across attendance, grades, inventory and sections. In service at GARSH; no longer running. |
 | *fun*, commissioned | Desktop app for a special education classroom: short focus, movement and calming activities chosen per student from a sensory profile, with records kept locally. Commissioned by a student teacher, who now owns the code — so it is not public. Used in special education. |
 | [`ccis-ctfd`](https://github.com/lukexodus/ccis-ctfd) | CTFd deployment behind Hack4Gov training events: challenge authoring, scoring, event ops. |
 | [`batac-dms`](https://github.com/lukexodus/batac-dms) | Numbering, routing, deadlines and audit history for a legislature. TypeScript modular monolith on PostgreSQL. **Team project (OJT)** — initial system only. |
