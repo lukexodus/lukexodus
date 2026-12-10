@@ -47,13 +47,15 @@ together, then fourth.
   Programming, second year.*
 - [`dcrlm`](https://github.com/lukexodus/dcrlm) — Lamport clocks, a lock server, a naming
   server, and tests for each. *Computer Networking, third year.*
-- [`bureaucratic-dead-end-detector`](https://github.com/lukexodus/bureaucratic-dead-end-detector) —
+- [`bureaucratic-dead-end-detector`](https://github.com/lukexodus/bureaucratic-dead-end-detector)
+  ([live](https://lukexodus.github.io/bureaucratic-dead-end-detector/)) —
   Philippine benefit requirements as a dependency graph (92 nodes, 129 edges, 11 goals), with a
   cycle check and fixed-point reachability showing which documents you can actually reach.
   *Automata Theory, third year.*
-- [`bhw-allocation`](https://github.com/lukexodus/bhw-allocation) — integer-programming model
-  allocating Barangay Health Workers across Batac City's 43 barangays under the RA 7883
-  staffing ratios. *Operations Research, third year.*
+- [`bhw-allocation`](https://github.com/lukexodus/bhw-allocation)
+  ([live](https://lukexodus.github.io/bhw-allocation/)) — integer-programming model allocating
+  Barangay Health Workers across Batac City's 43 barangays under the RA 7883 staffing ratios.
+  *Operations Research, third year.*
 - [`chenda`](https://github.com/lukexodus/chenda) — marketplace for perishable goods that ranks
   listings by a proximity-freshness score. TypeScript, PostgreSQL, containerised. *Software
   Engineering, third year.*
