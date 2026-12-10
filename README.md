@@ -1,35 +1,83 @@
 # Adrian Luke Labasan
 
-Software engineering student in Ilocos Norte, Philippines. I build systems that have to hold up outside a classroom — a document workflow platform for a city legislature, competition infrastructure for a college computing program — and I write interpreters, distributed locks, and physics simulations for the fundamentals. The engine I use daily is private; this page explains how it is built.
+Software engineering student in Ilocos Norte, Philippines. I build software for local
+institutions — public high schools, a city legislature — and I write interpreters,
+distributed locks and physics simulations so the fundamentals stay honest.
 
-## Loom — private, layered orchestration engine
+Most of what follows is verifiable by clicking a commit history. That is deliberate.
 
-One Python workspace that drives ten browser-based AI providers behind a single architecture. The source is private; the design is not.
+## Timeline
 
-- **Four enforced layers.** `loom-core` (protocols, Pydantic v2 models, SQLite schema, profile locks) → `loom-drivers` (one isolated adapter per provider) → `loom-runtime` (pool scheduling, retry policy, worker pool, telemetry) → `loom-pipeline` (multi-stage DAG with Jinja2 prompts, checkpoint and resume). Dependencies flow strictly downward and are enforced by `import-linter` contracts, so a driver cannot reach back into an application.
-- **Capability gating instead of provider branching.** Applications never test provider names. They inspect a `Capabilities` record and route on it, which is why adding an eleventh provider does not touch application code.
-- **One pipeline, several products.** Courseware generation, research dossiers, illustrated course builds, and a spaced-repetition suite all consume the same pipeline SDK with JSON I/O.
-- **Two front ends, one design system.** A FastAPI + SSE dashboard in Svelte 5 and a Textual TUI that share design tokens and keymaps.
-- **Testable without a network.** The suite runs fully offline across all four layers, with pyright in strict mode and Ruff as the gate; architecture decisions are recorded as ADRs under `docs/decisions`.
+- **2022, grade 11** — QR attendance for my own class in Python; the following year a C++
+  port with CMake, jansson and OpenXLSX ([`qrar`](https://github.com/lukexodus/qrar),
+  [`qrar-cpp`](https://github.com/lukexodus/qrar-cpp)).
+- **2023** — attendance, grades and inventory portals deployed at two public high schools
+  (CBNHS Poblacion and General Artemio Ricarte SHS). Hand-coded, before I used agents for
+  anything.
+- **2025** — Hack4Gov regional CTF, 1st runner-up.
+- **2026** — Hack4Gov regional champion, national qualifier. Founded my college's Hack4Gov
+  training programme and ran its competitions.
+- **2026** — document management and workflow for a city legislature:
+  [`batac-dms`](https://github.com/lukexodus/batac-dms).
 
-Happy to walk through the repository in an interview.
+## Shipped for real users
 
-## Public work worth opening first
-
-| Repository | Why it is interesting |
+| Work | What it is |
 | --- | --- |
-| [`batac-dms`](https://github.com/lukexodus/batac-dms) | Document management and workflow for a city legislature: numbering, routing, deadlines, and audit history. TypeScript modular monolith on PostgreSQL. |
-| [`chenda`](https://github.com/lukexodus/chenda) | Marketplace for perishable goods that ranks listings by a proximity-freshness score. Full-stack TypeScript. |
-| [`dcrlm`](https://github.com/lukexodus/dcrlm) | Distributed mutual exclusion with Lamport logical clocks: three workers contending for a shared GPU, a central lock manager, and a naming service. Standard library only. |
-| [`minicalc`](https://github.com/lukexodus/minicalc) | Interpreter for a small arithmetic language: hand-written lexer, precedence-aware recursive-descent parser, checked 32-bit AST evaluator, caret-style diagnostics. |
-| [`ccis-heat-load-backup-sim`](https://github.com/lukexodus/ccis-heat-load-backup-sim) | Physics-based, time-stepped model of a building's electricity demand under extreme heat, used to size solar and battery backup. |
-| [`inabel-pattern-identifier`](https://github.com/lukexodus/inabel-pattern-identifier) | Expert system identifying 22 traditional Ilocano weaving patterns, with a Prolog rule engine behind a Flask interface. |
+| [`batac-dms`](https://github.com/lukexodus/batac-dms) | Document numbering, routing, deadlines and audit history for a city legislature. TypeScript modular monolith on PostgreSQL. |
+| [`ccis-ctfd`](https://github.com/lukexodus/ccis-ctfd) | CTFd deployment used to run Hack4Gov training events: challenge authoring, scoring, event operations. |
+| School portals | Express + MongoDB + React, 71 endpoints across attendance, grades, inventory and sections. Deployed at two high schools; source is public, currently being hardened and documented (below). |
+
+## Status: in progress
+
+No claims here yet — these are works in progress, not finished projects.
+
+1. **Hardening the school portals.** They hold real student data at two schools and were
+   written by me with no tests, no CI and secrets in the repo. Adding characterization
+   tests over all 71 endpoints, an authorization matrix with a route-coverage gate,
+   migrations to replace eight ad-hoc scripts, and a deploy path a school IT coordinator
+   can run unaided. Also: a postmortem for the leaked JWT signing key I found and fixed.
+2. **`cueline`** — a local-first show-control runtime in Rust for small-venue live
+   production: op-log replication with resume, a monotonic cue clock, a fuzzed wire
+   protocol, and a single binary a volunteer can double-click.
+3. **`assay`** — an evaluation harness for structured extraction with small CPU models:
+   constructed ground truth, bootstrap confidence intervals, and byte-reproducible
+   ledgers, because most published model comparisons cannot be re-run.
+
+## Academic work
+
+Coursework, kept public because the code is a useful reference. Labelled honestly: not
+maintained, not production software.
+
+- [`dcrlm`](https://github.com/lukexodus/dcrlm) — distributed mutual exclusion with Lamport
+  logical clocks, a lock server, a naming server, and tests for the clock, framing and
+  naming paths. Standard library only.
+- [`minicalc`](https://github.com/lukexodus/minicalc) — interpreter for a small arithmetic
+  language: hand-written lexer, precedence-aware recursive-descent parser, checked 32-bit
+  AST evaluator, caret diagnostics.
+- [`ccis-heat-load-backup-sim`](https://github.com/lukexodus/ccis-heat-load-backup-sim) —
+  physics-based, time-stepped model of a building's electricity demand under extreme heat,
+  used to size solar and battery backup. Reproducible scenarios, pytest, Ruff.
+- [`inabel-pattern-identifier`](https://github.com/lukexodus/inabel-pattern-identifier) —
+  expert system identifying 22 traditional Ilocano weaving patterns, with a Prolog rule
+  engine behind a Flask interface.
+
+## Private tooling
+
+[`loom`](https://github.com/lukexodus/loom) is my daily driver and its source is private;
+the design is what is interesting. Four layers with dependencies enforced by
+`import-linter` contracts, proxies and `Capabilities` records instead of per-provider
+`if` branches, one pipeline SDK feeding several products, and an offline test suite
+across every layer. I am happy to walk through it in an interview.
 
 ## Tools I reach for
 
-Python (FastAPI, Pydantic, pytest, Ruff, pyright) · TypeScript (Svelte 5, SvelteKit, Node) · C and C++ (OpenCV, CMake) · Java · Prolog · PostgreSQL, SQLite · Docker · Linux
+Python (FastAPI, Pydantic, pytest, Ruff, pyright) · TypeScript (React, Svelte 5, Node) ·
+Rust · C and C++ (CMake, OpenCV) · Prolog · PostgreSQL, MongoDB, SQLite · Docker · Linux
 
 ## Notes
 
-- The repositories here are coursework, projects for local institutions, and tools I use daily. The six above are the ones I would want read.
-- [`loom-outputs`](https://github.com/lukexodus/loom-outputs) is the public mirror of study material generated by the Loom pipeline — 84 chapters, readable without any setup.
+- The academic section is separated on purpose: coursework answers "did they learn the
+  fundamentals", client work answers "can they ship to people who depend on it".
+- [`loom-outputs`](https://github.com/lukexodus/loom-outputs) is a public mirror of study
+  material generated by the pipeline — readable without any setup.
