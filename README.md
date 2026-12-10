@@ -42,6 +42,13 @@ Coursework, kept public as a reference. Not maintained, not production.
   CMake, jansson and OpenXLSX. *Practical Research, grade 11.*
 - [`dcrlm`](https://github.com/lukexodus/dcrlm) — Lamport clocks, a lock server, a naming
   server, and tests for each. *Computer Networking, third year.*
+- [`bureaucratic-dead-end-detector`](https://github.com/lukexodus/bureaucratic-dead-end-detector) —
+  Philippine benefit requirements as a dependency graph (92 nodes, 129 edges, 11 goals), with a
+  cycle check and fixed-point reachability showing which documents you can actually reach.
+  *Automata Theory, third year.*
+- [`bhw-allocation`](https://github.com/lukexodus/bhw-allocation) — integer-programming model
+  allocating Barangay Health Workers across Batac City's 43 barangays under the RA 7883
+  staffing ratios. *Operations Research, third year.*
 - [`minicalc`](https://github.com/lukexodus/minicalc) — lexer, precedence-aware
   recursive-descent parser, checked-arithmetic AST evaluator. *Programming Languages, fourth
   year.*
