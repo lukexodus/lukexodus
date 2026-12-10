@@ -13,9 +13,9 @@ commit history.
   [`qrar-cpp`](https://github.com/lukexodus/qrar-cpp)).
 - **2022** — *Hanapsalita*, a hand-coded Tagalog word finder in PHP. It ranked at the top of
   Google for its use case, then became redundant when LLMs made lookup free.
-- **2023** — attendance, grades and inventory portals deployed at two public high schools
-  (CBNHS Poblacion, General Artemio Ricarte SHS). Hand-coded, before I used agents.
-- **First year of college** — 1st place, college-wide web development competition.
+- **2023, first year of college** — attendance, grades and inventory portals deployed at two
+  public high schools (CBNHS Poblacion, General Artemio Ricarte SHS), hand-coded before I used
+  agents. 1st place in the college-wide web development competition.
 - **2025** — Hack4Gov regional CTF, 1st runner-up.
 - **2026** — Hack4Gov regional champion, national qualifier; founded CCIS's Hack4Gov training
   programme.
