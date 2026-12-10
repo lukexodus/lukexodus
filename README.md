@@ -28,21 +28,6 @@ is checkable in a commit history.
 | [`ccis-ctfd`](https://github.com/lukexodus/ccis-ctfd) | CTFd deployment behind Hack4Gov training events: challenge authoring, scoring, event ops. |
 | [`batac-dms`](https://github.com/lukexodus/batac-dms) | Numbering, routing, deadlines and audit history for a legislature. TypeScript modular monolith on PostgreSQL. **Team project (OJT)** — initial system only. |
 
-## In progress
-
-Nothing here is finished.
-
-- **Hardening the school portals.** They hold real student data and I wrote them with no
-  tests, no CI and secrets in the repo. Adding characterization tests over all 71 endpoints,
-  an authorization matrix with a route-coverage gate, migrations, and a deploy path a school
-  IT coordinator can run. A leaked JWT signing key I found there is fixed, with a
-  [postmortem](https://github.com/lukexodus/pob-students-portal/blob/main/SECURITY-postmortem-2026-12.md)
-  and a regression test.
-- **`cueline`** — Rust runtime for small-venue live production: op-log replication with
-  resume, a monotonic cue clock, a fuzzed wire protocol, one binary a volunteer can open.
-- **`assay`** — evaluation harness for small CPU models: constructed ground truth, bootstrap
-  intervals, byte-reproducible ledgers.
-
 ## Academic work
 
 Coursework, kept public as a reference. Not maintained, not production.
@@ -56,13 +41,6 @@ Coursework, kept public as a reference. Not maintained, not production.
   backup.
 - [`inabel-pattern-identifier`](https://github.com/lukexodus/inabel-pattern-identifier) —
   Prolog expert system identifying 22 Ilocano weaving patterns.
-
-## Private tooling
-
-[`loom`](https://github.com/lukexodus/loom) is my daily driver; the source is private, the
-design is not: four layers with dependencies enforced by `import-linter`, `Capabilities`
-records instead of per-provider branches, one pipeline SDK feeding several products, offline
-tests. Happy to walk through it.
 
 ## Assessment
 
