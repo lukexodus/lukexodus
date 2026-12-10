@@ -7,9 +7,8 @@ commissioned accessibility app for special-needs learners.
 
 ## Timeline
 
-- **2022, grade 11** — QR attendance for my class in Python, then ported to C++ with CMake,
-  jansson and OpenXLSX ([`qrar`](https://github.com/lukexodus/qrar),
-  [`qrar-cpp`](https://github.com/lukexodus/qrar-cpp)).
+- **2022, grade 11** — my research project: QR attendance for my class, in Python and later in
+  C and C++ (academic work below).
 - **2022** — *Hanapsalita*, a hand-coded Tagalog word finder in PHP. It ranked at the top of
   Google for its use case, then became redundant when LLMs made lookup free.
 - **2022, grade 12** — attendance, grades and inventory portals built for two public high
@@ -37,6 +36,10 @@ commissioned accessibility app for special-needs learners.
 
 Coursework, kept public as a reference. Not maintained, not production.
 
+- [`qrar`](https://github.com/lukexodus/qrar) and
+  [`qrar-cpp`](https://github.com/lukexodus/qrar-cpp) — grade 11 research project: a QR code
+  attendance recorder in Python, syncing to Google Sheets with email notifications, then
+  rewritten in C and C++ with CMake, jansson and OpenXLSX.
 - [`dcrlm`](https://github.com/lukexodus/dcrlm) — Lamport clocks, a lock server, a naming
   server, and tests for each.
 - [`minicalc`](https://github.com/lukexodus/minicalc) — lexer, precedence-aware
