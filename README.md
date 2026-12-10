@@ -44,7 +44,12 @@ Coursework, kept public as a reference. Not maintained, not production.
 
 ## Assessment
 
-TOPCIT — **600 / 1000**, Level 3 (Competent, 400–649). Sitting of 10 December 2025.
+TOPCIT (Test of Practical Competency in IT), sat 10 December 2025 — **600 / 1000**,
+Level 3 (Competent, 400–649), 48 of 65 items correct.
+
+The same report puts that in context: the all-examinee average is **233.6** and the top-10%
+benchmark is **568.5**. Strongest areas were software engineering (83% against a 22% cohort
+average) and technical communication and project management (93% against 35%).
 
 ## Tools
 
