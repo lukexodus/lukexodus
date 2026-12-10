@@ -77,8 +77,8 @@ average) and technical communication and project management (93% against 35%).
 
 ## Tools
 
-Python (FastAPI, Pydantic, pytest) · TypeScript (React, Svelte, Node) · Rust · C/C++ (CMake,
-OpenCV) · Prolog · PostgreSQL, MongoDB, SQLite · Docker · Linux
+Python (FastAPI, Pydantic, pytest) · TypeScript (React, Next.js, Svelte, Node) · Rust ·
+C/C++ (CMake, OpenCV) · Prolog · PostgreSQL, MongoDB, SQLite · Docker · Linux
 
 ## Notes
 
