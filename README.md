@@ -27,7 +27,7 @@ commissioned accessibility app for special-needs learners.
 | Work | What it is |
 | --- | --- |
 | *Hanapsalita* | Tagalog word finder, hand-coded in PHP (2022). At its peak it averaged around **10,000 users a month**. Retired: LLMs made lookup free. Source is private. |
-| School portals | Express + MongoDB + React, 71 endpoints across attendance, grades, inventory and sections. Deployed at two high schools; no longer in production. |
+| School portals | Express + MongoDB + React, 71 endpoints across attendance, grades, inventory and sections. Deployed at CBNHS Poblacion and GARSH; no longer in production. |
 | *fun*, commissioned | Desktop app for a special education classroom: short focus, movement and calming activities chosen per student from a sensory profile, with records kept locally. Commissioned by a student teacher, who now owns the code — so it is not public. Used in special education. |
 | [`ccis-ctfd`](https://github.com/lukexodus/ccis-ctfd) | CTFd deployment behind Hack4Gov training events: challenge authoring, scoring, event ops. |
 | [`batac-dms`](https://github.com/lukexodus/batac-dms) | Numbering, routing, deadlines and audit history for a legislature. TypeScript modular monolith on PostgreSQL. **Team project (OJT)** — initial system only. |
@@ -42,9 +42,8 @@ together, then fourth.
   Python, syncing to Google Sheets with email notifications, then rewritten in C and C++ with
   CMake, jansson and OpenXLSX. *Practical Research, grade 11.*
 - [`codemight`](https://github.com/daawaan4x/codemight) — a coding-education platform in
-  Next.js, built by a three-person team. 96 of the repository's commits are mine; my own fork
-  is an unmodified mirror, so the link goes to the shared repository. *Web Development &
-  Programming, second year.*
+  Next.js, built by a three-person team. My own fork is an unmodified mirror, so the link goes
+  to the shared repository. *Web Development & Programming, second year.*
 - [`dcrlm`](https://github.com/lukexodus/dcrlm) — Lamport clocks, a lock server, a naming
   server, and tests for each. *Computer Networking, third year.*
 - [`bureaucratic-dead-end-detector`](https://github.com/lukexodus/bureaucratic-dead-end-detector)
