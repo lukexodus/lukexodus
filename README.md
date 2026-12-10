@@ -41,6 +41,10 @@ together, then fourth.
   [`qrar-cpp`](https://github.com/lukexodus/qrar-cpp) — a QR code attendance recorder in
   Python, syncing to Google Sheets with email notifications, then rewritten in C and C++ with
   CMake, jansson and OpenXLSX. *Practical Research, grade 11.*
+- [`codemight`](https://github.com/daawaan4x/codemight) — a coding-education platform in
+  Next.js, built by a three-person team. 96 of the repository's commits are mine; my own fork
+  is an unmodified mirror, so the link goes to the shared repository. *Web Development &
+  Programming, second year.*
 - [`dcrlm`](https://github.com/lukexodus/dcrlm) — Lamport clocks, a lock server, a naming
   server, and tests for each. *Computer Networking, third year.*
 - [`bureaucratic-dead-end-detector`](https://github.com/lukexodus/bureaucratic-dead-end-detector) —
