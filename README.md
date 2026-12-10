@@ -14,6 +14,7 @@ is checkable in a commit history.
   Google for its use case, then became redundant when LLMs made lookup free.
 - **2023** — attendance, grades and inventory portals deployed at two public high schools
   (CBNHS Poblacion, General Artemio Ricarte SHS). Hand-coded, before I used agents.
+- **First year of college** — 1st place, college-wide web development competition.
 - **2025** — Hack4Gov regional CTF, 1st runner-up.
 - **2026** — Hack4Gov regional champion, national qualifier; founded my college's training
   programme.
