@@ -74,6 +74,12 @@ the design is what is interesting. Four layers with dependencies enforced by
 `if` branches, one pipeline SDK feeding several products, and an offline test suite
 across every layer. I am happy to walk through it in an interview.
 
+## Assessment
+
+TOPCIT (Test of Practical Competency in IT) — **600 / 1000**, Level 3 (Competent), the band
+described as addressing technical and business problems at university-graduate level. Most
+recent sitting.
+
 ## Tools I reach for
 
 Python (FastAPI, Pydantic, pytest, Ruff, pyright) · TypeScript (React, Svelte 5, Node) ·
