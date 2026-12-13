@@ -10,7 +10,8 @@ commissioned accessibility app for special-needs learners.
 - **2022, grade 11** — my research project: QR attendance for my class, in Python and later in
   C and C++ (academic work below).
 - **2022** — *Hanapsalita*, a hand-coded Tagalog word finder in PHP. It ranked at the top of
-  Google for its use case, then became redundant when LLMs made lookup free.
+  Google for its use case, then became redundant when LLMs made lookup free. The source is
+  public, and so is the postmortem of a database password I had committed to it.
 - **2022, grade 12** — attendance, grades and inventory portal, hand-coded before I used
   agents: written for CBNHS Poblacion, put into service at General Artemio Ricarte SHS. The
   repositories were published the following year.
@@ -26,7 +27,7 @@ commissioned accessibility app for special-needs learners.
 
 | Work | What it is |
 | --- | --- |
-| *Hanapsalita* | Tagalog word finder, hand-coded in PHP (2022). At its peak it averaged around **10,000 users a month**. Retired: LLMs made lookup free. Source is private. |
+| [*Hanapsalita*](https://github.com/lukexodus/hanapsalita.com) | Tagalog word finder, hand-coded in PHP (2022). At its peak it averaged around **10,000 users a month**. Retired: LLMs made lookup free. Source published, with the postmortem of a credential that was committed to it. |
 | School portals | Express + MongoDB + React, 71 endpoints across attendance, grades, inventory and sections. In service at GARSH; no longer running. |
 | *fun*, commissioned | Desktop app for a special education classroom: short focus, movement and calming activities chosen per student from a sensory profile, with records kept locally. Commissioned by a student teacher, who now owns the code — so it is not public. Used in special education. |
 | [`ccis-ctfd`](https://github.com/lukexodus/ccis-ctfd) | CTFd deployment behind Hack4Gov training events: challenge authoring, scoring, event ops. |
